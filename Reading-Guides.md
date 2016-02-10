@@ -1,4 +1,5 @@
-# Awesome Competitive Programming Reading Guides
+# Reading Guides
+Reading Guides for Awesome Competitive Programming
 
 ## Table of Contents
 - [English](#english) (under construction)
