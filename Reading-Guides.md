@@ -7,7 +7,7 @@ Reading Guides for Awesome Competitive Programming
 
 ## English
 ### Forewords
-NPSC 2006 was the very fist programming contest I attended, so 2016 would count as my 11th year in competitive programming. During my venture, I often struggled to dig out good materials to learn (Wikipedia is simply too "academic" for me). This prompted me to share all the good and publicly-accessible information with everyone here.
+NPSC 2006 (Taiwan) was the very fist programming contest I attended, so 2016 would count as my 11th year in the competitive programming scene. During my long and hard-fought venture, I often struggled to find good materials to learn from (Wikipedia is too "academic" for me). This motivated me to share all the awesome and publicly-accessible information I've accumulated over the years.
 
 I hope this list can help everyone more or less :)
 
@@ -18,17 +18,17 @@ This is what I would consider the baseline for competitive programmers today.
 
 Once you've understood most of it, turn to:  
 Good Blog Post Resources about Algorithm and Data Structures - Codeforces  
-and pick any topics you would like to learn. I'd say the level of difficulty is about average (although there are some pretty advanced ones).
+and pick any topics you would like to learn. I'd say the level of difficulty here is about average (although there are some pretty advanced ones).
 
 For more advanced topics,  
 I'd say it really depends as some regions do favor particular domains of knowledge over others.  
 Nonetheless, I think you should still be able to find something useful in this list :)
 
-Once you've learned and implemented an algorithm or a data structure, you can checkout others' implementations on the Implementations / Notebooks section. Theirs can be more robust at times. You may also be able to tell what everyone else is learning.
+Once you've learned and implemented an algorithm or a data structure, you can checkout others' implementations on the Implementations / Notebooks section as theirs can be more robust. You may also be able to tell what everyone else is learning.
 
 Possibly one that's not included in other lists is: I also have a section dedicated to social media.  
 Connecting with people worldwide is important as far as I'm concerned.  
-You can definitely learn a lot from these people :)
+You can definitely learn a lot from the people there :)
 
 ## Chinese, Taiwan
 ### 前言
