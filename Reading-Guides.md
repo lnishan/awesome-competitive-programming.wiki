@@ -2,11 +2,10 @@
 Reading Guides for Awesome Competitive Programming
 
 ## Table of Contents
-- [English](#english) (under construction)
+- [English](#english)
 - [Chinese, Taiwan](#chinese-taiwan)
 
 ## English
-(This list is still under construction)
 ### Forewords
 NPSC 2006 was the very fist programming contest I attended, so 2016 would count as my 11th year in competitive programming. During my venture, I often struggled to dig out good materials to learn (Wikipedia is simply too "academic" for me). This prompted me to share all the good and publicly-accessible information with everyone here.
 
@@ -24,6 +23,8 @@ and pick any topics you would like to learn. I'd say the level of difficulty is 
 For more advanced topics,  
 I'd say it really depends as some regions do favor particular domains of knowledge over others.  
 Nonetheless, I think you should still be able to find something useful in this list :)
+
+Once you've learned and implemented an algorithm or a data structure, you can checkout others' implementations on the Implementations / Notebooks section. Theirs can be more robust at times. You may also be able to tell what everyone else is learning.
 
 Possibly one that's not included in other lists is: I also have a section dedicated to social media.  
 Connecting with people worldwide is important as far as I'm concerned.  
