@@ -6,45 +6,56 @@ Reading Guides for Awesome Competitive Programming
 - [Chinese, Taiwan](#chinese-taiwan)
 
 ## English
-Under construction ...
+(This list is still under construction)
+### Forewords
+NPSC 2006 was the very fist programming contest I attended, so 2016 would count as my 11th year in competitive programming. During my venture, I often struggled to dig out good materials to learn (Wikipedia is simply too "academic" for me). This prompted me to share all the good and publicly-accessible information with everyone here.
+
+I hope this list can help everyone more or less :)
+
+### Reading Guide
+For beginners, I'd suggest to start from:  
+Stanford CS 97SI: Introduction to Competitive Programming Contests  
+This is what I would consider the baseline for competitive programmers today.
+
+Once you've understood most of it, turn to:  
+Good Blog Post Resources about Algorithm and Data Structures - Codeforces  
+and pick any topics you would like to learn. I'd say the level of difficulty is about average (although there are some pretty advanced ones).
+
+For more advanced topics,  
+I'd say it really depends as some regions do favor particular domains of knowledge over others.  
+Nonetheless, I think you should still be able to find something useful in this list :)
+
+Possibly one that's not included in other lists is: I also have a section dedicated to social media.  
+Connecting with people worldwide is important as far as I'm concerned.  
+You can definitely learn a lot from these people :)
 
 ## Chinese, Taiwan
-
 ### 前言
-
 NPSC 2006 是我第一場程式競賽，轉眼間這是我的第11年了 0.0 (?)  
-在我的競賽生涯中，我常常為了找不到好的參考資料所苦  
-(維基百科寫的根本都是文言文QWQ)  
-所以我決定在這邊分享自己這幾年來陸續匯集的、可以公開分享的資料  
-另外我也寫了一點導讀 :)
-
-### GitHub
-
-[lnishan/awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming)  
-(希望) 這份列表會持續更新，也歡迎送 Pull Request 給我 :)  
+在我的競賽生涯中，我常常為了找不到好的參考資料所苦（維基百科寫的根本都是文言文QWQ）  
+所以我決定在這邊分享自己這幾年來陸續匯集的、可以公開分享的資料，
+希望能多少幫助到大家 ：）
 
 ### 導讀
-
 如果是初學者，建議可以從  
 Stanford CS 97SI: Introduction to Competitive Programming Contests  
 開始看；這裡的內容大概就是目前選手的能力基礎線。
 
 對基本的內容略知一二之後，可以轉到   
 Good Blog Post Resources about Algorithm and Data Structures - Codeforces  
-挑選主題學習；這裡的內容大概是目前一般選手的能力範圍。
+挑選主題學習；這裡的內容大概是目前一般選手的能力範圍（不過有幾項確實有點難）。
 
 進階的主題基本上就是看個人造化了 (?)  
-台灣這邊好像是跟中國大陸的主題比較多，可以參考 国家集训队论文 1999-2009  
-2010之後的也有但是我在GitHub找不到，其他地方是有 ...  (百X文庫或是豆X網之類的)  
+台灣這邊好像是跟中國大陸的主題比較多，可以參考 国家集训队论文 1999-2015  
 東北歐最有名的資源是 E-Maxx，用Google翻譯成英文可以大致看得懂。  
 有趣的是從這邊可以看出各個賽區強調的知識其實不太相同 :P
 
 如果學了某個主題寫不出來，或是想要參考有沒有更好的解法，  
 可以看 Implementations / Notebooks 這個區塊的內容；  
-語言、語法這部分可以參考 Language specifics 這個區塊；  
+語言、語法這部分可以參考 Language Specifics 這個區塊；  
 
-需要練習的話，會建議使用 Sites to practice 底下列的網站，  
-並且搭配 Problem classifiers (題目分類) 列的服用；  
+需要練習的話，會建議使用 Sites to Practice 底下列的網站，  
+並且搭配 Problem Classifiers (題目分類) 列的服用；  
 
 接下來我在 Books 列了一些經典書，英文書不太便宜，  
 我個人認為之中列的中文書比較好一點，  
