@@ -1,7 +1,7 @@
 # Reading Guides
 Reading Guides for Awesome Competitive Programming
 
-## Table of Contents
+## Languages / Regions
 - [English](#english)
 - [Chinese, Taiwan](#chinese-taiwan)
 
