@@ -7,7 +7,7 @@ Reading Guides for Awesome Competitive Programming
 
 ## English
 ### Forewords
-NPSC 2006 (Taiwan) was the very first programming contest I attended, so 2016 would count as my 11th year in the competitive programming scene. During my long and hard-fought venture, I often struggled to find good materials to learn from (Wikipedia was way too "academic" for me). This motivated me to share all the awesome and publicly-accessible resources I've accumulated over the years.
+NPSC 2006 (Taiwan) was the very first programming contest I attended, so 2016 would count as my 11th year in the competitive programming scene. During my long and hard-fought venture, I often struggled to find good materials to learn from (Wikipedia was way too "academic" for me). This motivated me to share all the awesome and publicly-accessible resources I've collected over the years.
 
 I hope this list can help everyone more or less :)
 
